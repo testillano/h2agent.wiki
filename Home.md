@@ -1,3 +1,8 @@
-Welcome to the h2agent wiki!
+# Welcome to the h2agent wiki !
 
-Quick start [here](https://github.com/testillano/h2agent#how-can-you-use-it-).
+## Quick path:
+
+* [How to use](https://github.com/testillano/h2agent#how-can-you-use-it-)
+* [Demo](https://github.com/testillano/h2agent#demo)
+* [Kata](
+https://github.com/testillano/h2agent#kata)
