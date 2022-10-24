@@ -7,3 +7,7 @@
 * [Demo](https://github.com/testillano/h2agent#demo)
 * [Kata](
 https://github.com/testillano/h2agent#kata)
+
+## Backlog:
+
+* Client capability implementation planned for 4.x.x
